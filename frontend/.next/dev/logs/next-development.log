@@ -1,0 +1,26 @@
+[00:00:01.668] Server  LOG     ✓ Ready in 1084ms
+[00:00:11.336] Server  LOG     ○ Compiling / ...
+[00:00:17.595] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:54.671] Browser ERROR   Sign in failed: Incorrect email or password
+[00:01:05.176] Browser ERROR   Sign in failed: Incorrect email or password
+[00:01:07.046] Browser ERROR   Sign in failed: Incorrect email or password
+[00:01:25.603] Browser ERROR   Sign in failed: Incorrect email or password
+[00:01:42.389] Browser ERROR   Sign in failed: Incorrect email or password
+[00:02:09.182] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:19.574] Browser ERROR   Sign in failed: Incorrect email or password
+[00:03:44.964] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:01.410] Browser ERROR   Sign in failed: Incorrect email or password
+[00:04:11.011] Browser ERROR   Sign in failed: Incorrect email or password
+[00:04:16.303] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:49.435] Browser ERROR   API call error: {}
+[00:11:49.435] Browser WARN    Real API failed, using mock API as fallback
+[00:14:41.891] Browser ERROR   API call error: {}
+[00:14:41.891] Browser WARN    Real API failed, using mock API as fallback
+[00:19:10.892] Browser ERROR   API call error: {}
+[00:19:10.892] Browser WARN    Real API failed, using mock API as fallback
+[00:19:14.199] Browser ERROR   API call error: {}
+[00:19:14.199] Browser WARN    Real API failed, using mock API as fallback
+[00:19:29.865] Browser ERROR   API call error: {}
+[00:19:29.865] Browser WARN    Real API failed, using mock API as fallback
+[00:19:45.599] Browser ERROR   API call error: {}
+[00:19:45.599] Browser WARN    Real API failed, using mock API as fallback
